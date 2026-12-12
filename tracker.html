@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker (HTML + CSS only)</title>
+  <link rel="stylesheet" href="tracker.css">
+</head>
+<body>
+
+  <header>
+    <h1>Habit Tracker</h1>
+    <label>Date: <input type="date" class="date"></label>
+  </header>
+
+  <main>
+
+    <!-- SLEEP -->
+    <section class="card">
+      <h2>😴 Sleep</h2>
+      <input type="number" min="0" max="24" step="0.5" placeholder="Hours slept (goal 8)">
+      <p class="hint">How close to your goal?</p>
+      <div class="levels">
+        <input type="radio" name="sleep" id="sleep0" value="0" checked><label for="sleep0">0%</label>
+        <input type="radio" name="sleep" id="sleep25" value="25"><label for="sleep25">25%</label>
+        <input type="radio" name="sleep" id="sleep50" value="50"><label for="sleep50">50%</label>
+        <input type="radio" name="sleep" id="sleep75" value="75"><label for="sleep75">75%</label>
+        <input type="radio" name="sleep" id="sleep100" value="100"><label for="sleep100">100%</label>
+        <div class="progress"><div class="bar"></div></div>
+      </div>
+    </section>
+
+    <!-- STEPS -->
+    <section class="card">
+      <h2>👟 Steps</h2>
+      <input type="number" min="0" placeholder="Steps today (goal 10,000)">
+      <p class="hint">How close to your goal?</p>
+      <div class="levels">
+        <input type="radio" name="steps" id="steps0" value="0" checked><label for="steps0">0%</label>
+        <input type="radio" name="steps" id="steps25" value="25"><label for="steps25">25%</label>
+        <input type="radio" name="steps" id="steps50" value="50"><label for="steps50">50%</label>
+        <input type="radio" name="steps" id="steps75" value="75"><label for="steps75">75%</label>
+        <input type="radio" name="steps" id="steps100" value="100"><label for="steps100">100%</label>
+        <div class="progress"><div class="bar"></div></div>
+      </div>
+    </section>
+
+    <!-- RUNNING -->
+    <section class="card">
+      <h2>🏃 Running</h2>
+      <input type="number" min="0" step="0.1" placeholder="Kilometres run (goal 5)">
+      <p class="hint">How close to your goal?</p>
+      <div class="levels">
+        <input type="radio" name="run" id="run0" value="0" checked><label for="run0">0%</label>
+        <input type="radio" name="run" id="run25" value="25"><label for="run25">25%</label>
+        <input type="radio" name="run" id="run50" value="50"><label for="run50">50%</label>
+        <input type="radio" name="run" id="run75" value="75"><label for="run75">75%</label>
+        <input type="radio" name="run" id="run100" value="100"><label for="run100">100%</label>
+        <div class="progress"><div class="bar"></div></div>
+      </div>
+    </section>
+
+    <!-- FOOD -->
+    <section class="card">
+      <h2>🍽️ Food</h2>
+      <div class="row"><input type="text" placeholder="Breakfast"><input type="number" class="kcal" placeholder="kcal"></div>
+      <div class="row"><input type="text" placeholder="Lunch"><input type="number" class="kcal" placeholder="kcal"></div>
+      <div class="row"><input type="text" placeholder="Dinner"><input type="number" class="kcal" placeholder="kcal"></div>
+      <div class="row"><input type="text" placeholder="Snack"><input type="number" class="kcal" placeholder="kcal"></div>
+      <div class="row"><input type="text" placeholder="Snack"><input type="number" class="kcal" placeholder="kcal"></div>
+    </section>
+
+    <!-- DAILY TASKS -->
+    <section class="card">
+      <h2>✅ Daily Tasks</h2>
+      <p class="hint">Type a task, then tick it when done.</p>
+      <ul class="tasks">
+        <li><input type="checkbox"><input type="text" placeholder="Task 1"></li>
+        <li><input type="checkbox"><input type="text" placeholder="Task 2"></li>
+        <li><input type="checkbox"><input type="text" placeholder="Task 3"></li>
+        <li><input type="checkbox"><input type="text" placeholder="Task 4"></li>
+        <li><input type="checkbox"><input type="text" placeholder="Task 5"></li>
+        <li><input type="checkbox"><input type="text" placeholder="Task 6"></li>
+      </ul>
+    </section>
+
+    <!-- WEEKLY OVERVIEW -->
+    <section class="card wide">
+      <h2>📅 Weekly Overview</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th></th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Sleep (hrs)</th>
+              <td><input type="number"></td><td><input type="number"></td><td><input type="number"></td>
+              <td><input type="number"></td><td><input type="number"></td><td><input type="number"></td>
+              <td><input type="number"></td>
+            </tr>
+            <tr>
+              <th>Steps</th>
+              <td><input type="number"></td><td><input type="number"></td><td><input type="number"></td>
+              <td><input type="number"></td><td><input type="number"></td><td><input type="number"></td>
+              <td><input type="number"></td>
+            </tr>
+            <tr>
+              <th>Run (km)</th>
+              <td><input type="number"></td><td><input type="number"></td><td><input type="number"></td>
+              <td><input type="number"></td><td><input type="number"></td><td><input type="number"></td>
+              <td><input type="number"></td>
+            </tr>
+            <tr>
+              <th>Calories</th>
+              <td><input type="number"></td><td><input type="number"></td><td><input type="number"></td>
+              <td><input type="number"></td><td><input type="number"></td><td><input type="number"></td>
+              <td><input type="number"></td>
+            </tr>
+            <tr>
+              <th>Tasks done</th>
+              <td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td>
+              <td><input type="checkbox"></td><td><input type="checkbox"></td><td><input type="checkbox"></td>
+              <td><input type="checkbox"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <p class="note">
+    This version uses no JavaScript, so nothing is saved. Use your browser's
+    Print (or "Save as PDF") to keep a copy of your day.
+  </p>
+
+</body>
+</html>
